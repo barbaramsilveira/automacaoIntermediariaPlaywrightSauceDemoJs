@@ -22,3 +22,7 @@ Thumbs.db
 # IDEs/Editor
 .vscode/
 .idea/
+
+# Pastas do Allure
+allure-results/
+allure-report/
