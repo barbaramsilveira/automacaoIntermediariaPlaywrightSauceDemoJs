@@ -73,17 +73,18 @@ npm install
 ```
 npm init playwright@latest
 
+```
+
 - Durante a configuração, confirme:
 
-    - Linguagem: JavaScript
+    - **Linguagem:** JavaScript
 
-    - Pasta de testes: tests
+    - **Pasta de testes:** tests
 
-    - Adicionar workflow GitHub Actions: opcional
+    - **Adicionar workflow GitHub Actions:** opcional
 
-    - Instalar navegadores Playwright: sim
+    - **Instalar navegadores Playwright:** sim
 
-```
 ----
 #### 4. Executar os testes:
 
